@@ -17,6 +17,6 @@
 
 ---
 #### 🔗 Links | 外部链接
-* [GitHub Repo](https://github.com/你的用戶名/你的倉庫名)
+* [GitHub Repo](https://github.com/Yau08/LOGA)
 * [FrathWiki Page](https://frathwiki.com/Conlang:Loga)
 
