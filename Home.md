@@ -1,0 +1,22 @@
+### 📖 Loga Manual | 语言手册
+
+#### 🏗️ Foundation | 基础协议
+* [[Home]] - Introduction | 语言简介
+* [[Numbers]] - Numeric System | 万进位数字系统
+* [[Symbols]] - Math & Geometry | 数学与几何符号
+* [[Commands]] - Editor & System | 编辑与系统指令
+
+#### 📝 Grammar | 语法规则
+* [[Phonology]] - Pronunciation | 发音指南
+* [[Syntax]] - Word Order | 句法与词序
+* [[Particles]] - Functional Words | 助词(de)与功能词
+
+#### 📚 Lexicon | 词汇库
+* [[Dictionary]] - Essential Words | 基础词典
+* [[Phrases]] - Daily Expressions | 日常用语
+
+---
+#### 🔗 Links | 外部链接
+* [GitHub Repo](https://github.com/你的用戶名/你的倉庫名)
+* [FrathWiki Page](https://frathwiki.com/Conlang:Loga)
+
