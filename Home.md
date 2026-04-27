@@ -12,6 +12,7 @@
 * [[Particles]] - Functional Words | 助词(de)与功能词
 
 #### 📚 Lexicon | 词汇库
+* [[Words]] - High Frequency words | 高频单词
 * [[Dictionary]] - Essential Words | 基础词典
 * [[Phrases]] - Daily Expressions | 日常用语
 
