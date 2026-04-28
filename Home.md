@@ -9,9 +9,9 @@
 #### 📝 Grammar | 语法规则
 * [[Phonology]] - Pronunciation | 发音指南
 * [[Syntax]] - Word Order | 句法与词序
-* [[Particles]] - Functional Words | 助词与功能词
 
 #### 📚 Lexicon | 词汇库
+* [[Particles]] - Core Words | 核心词
 * [[Words]] - High Frequency words | 高频单词
 * [[Dictionary]] - Essential Words | 基础词典
 * [[Phrases]] - Daily Expressions | 日常用语
