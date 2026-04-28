@@ -1,4 +1,4 @@
-| Value | Loga Word | English Logic | Logic Backend |
+| Value | Loga Word | English Explain | 中文说明 |
 | :--- | :--- | :--- | :--- |
 | 0 | lin | Zero | 零 |
 | 1 | ye | 1 | 基本數 (1) |
