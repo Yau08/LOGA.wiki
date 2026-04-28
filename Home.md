@@ -7,15 +7,14 @@
 * [[Commands]] - Editor & System | 编辑与系统指令
 
 #### 📝 Grammar | 语法规则
-* [[Phonology]] - Pronunciation | 发音指南
-* [[Syntax]] - Word Order | 句法与词序
+* [[Pronunciation]] - 发音指南
+* [[Word Order]] - 句法与词序
 
 #### 📚 Lexicon | 词汇库
-* [[Core Words]] - Core Words | 核心词
-* [[Words]] - High Frequency words | 高频单词
-* [[Dictionary]] - Essential Words | 基础词典
-* [[Phrases]] - Daily Expressions | 日常用语
-* [[Particles]] - Core Words | 核心词
+* [[Core Words]] - 核心词
+* [[High Frequency Words]] - 高频单词
+* [[Dictionary]] - 基础词典
+* [[Daily Expressions]] - 日常用语
 ---
 #### 🔗 Links | 外部链接
 * [GitHub Repo](https://github.com/Yau08/LOGA)
