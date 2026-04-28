@@ -1,7 +1,7 @@
 ### 📖 Loga Manual | 语言手册
 
 #### 🏗️ Foundation | 基础协议
-* [[Home]] - Introduction | 语言简介
+* [[Introduction]] - 语言简介
 * [[Numeric System]] - 万进位数字系统
 * [[Symbols]] - 符号
 
