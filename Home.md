@@ -15,7 +15,7 @@
 * [[Words]] - High Frequency words | 高频单词
 * [[Dictionary]] - Essential Words | 基础词典
 * [[Phrases]] - Daily Expressions | 日常用语
-
+* [[Particles]] - Core Words | 核心词
 ---
 #### 🔗 Links | 外部链接
 * [GitHub Repo](https://github.com/Yau08/LOGA)
