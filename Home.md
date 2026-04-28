@@ -2,9 +2,8 @@
 
 #### 🏗️ Foundation | 基础协议
 * [[Home]] - Introduction | 语言简介
-* [[Numbers]] - Numeric System | 万进位数字系统
-* [[Symbols]] - Math & Geometry | 数学与几何符号
-* [[Commands]] - Editor & System | 编辑与系统指令
+* [[Numeric System]] - 万进位数字系统
+* [[Symbols]] - 符号
 
 #### 📝 Grammar | 语法规则
 * [[Pronunciation]] - 发音指南
