@@ -11,7 +11,7 @@
 * [[Syntax]] - Word Order | 句法与词序
 
 #### 📚 Lexicon | 词汇库
-* [[Particles]] - Core Words | 核心词
+* [[Core Words]] - Core Words | 核心词
 * [[Words]] - High Frequency words | 高频单词
 * [[Dictionary]] - Essential Words | 基础词典
 * [[Phrases]] - Daily Expressions | 日常用语
